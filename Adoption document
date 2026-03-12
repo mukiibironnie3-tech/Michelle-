@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dog Adoption Application</title>
+<style>
+body{
+font-family: Arial, sans-serif;
+background:#f4f4f4;
+padding:20px;
+}
+
+.container{
+background:white;
+padding:20px;
+max-width:800px;
+margin:auto;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1{
+text-align:center;
+}
+
+input, select, textarea{
+width:100%;
+padding:8px;
+margin:5px 0 15px 0;
+}
+
+button{
+background:#2c7a7b;
+color:white;
+border:none;
+padding:10px 20px;
+font-size:16px;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#225e60;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>MichelleDogsLove Rescue</h1>
+<h3>Dog Adoption Application Form</h3>
+
+<label>Full Name</label>
+<input type="text">
+
+<label>Email</label>
+<input type="email">
+
+<label>Phone</label>
+<input type="text">
+
+<label>Address</label>
+<input type="text">
+
+<label>Why do you want to adopt a dog?</label>
+<select>
+<option>Pet & Companion</option>
+<option>Guard Dog</option>
+<option>Gift</option>
+<option>For a Child</option>
+<option>Other</option>
+</select>
+
+<label>Who will be the dog's primary caretaker?</label>
+<input type="text">
+
+<label>How much daily exercise can you give your dog?</label>
+<input type="text">
+
+<label>Preferred Dog Energy Level</label>
+<select>
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+</select>
+
+<label>Preferred Dog Age</label>
+<select>
+<option>Puppy</option>
+<option>Adult</option>
+<option>Senior</option>
+<option>No Preference</option>
+</select>
+
+<label>Additional Information</label>
+<textarea rows="4"></textarea>
+
+<button type="submit">Submit Application</button>
+
+</div>
+
+</body>
+</html>
